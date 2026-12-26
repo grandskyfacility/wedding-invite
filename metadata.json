@@ -1,0 +1,6 @@
+{
+  "name": "Shrestha & Harsh — Wedding Invitation",
+  "description": "A Shiv Parinay inspired digital wedding invitation for Shrestha Gangwar and Harsh Gangwar at Mangalam Palace, Kaimganj on February 1–2, 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
